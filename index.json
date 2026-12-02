@@ -1,0 +1,77 @@
+{
+  "serial": 1,
+  "packages": [
+    {
+      "id": "exdexex.amber",
+      "version": "1.0.0",
+      "name": "Amber",
+      "publisher": "exDEXex",
+      "description": "The warm light of an old monochrome monitor.",
+      "license": "CC0-1.0",
+      "minApp": "0.10.0",
+      "contents": [
+        "themes"
+      ],
+      "permissions": [],
+      "sha256": "e04bad5369e9d1654f9f6c0a5e0394f983e096255c72c126e7a0b4eb831914bf",
+      "size": 791,
+      "url": "https://github.com/JinHo-von-Choi/exdexex-catalog/releases/download/packages/exdexex.amber-1.0.0.exdexext"
+    },
+    {
+      "id": "exdexex.failed-commands",
+      "version": "1.0.0",
+      "name": "Failed commands",
+      "publisher": "exDEXex",
+      "description": "Commands of the focused pane that ended with an error.",
+      "license": "GPL-3.0-only",
+      "minApp": "0.10.0",
+      "contents": [
+        "widgets"
+      ],
+      "permissions": [
+        "commands.recent"
+      ],
+      "sha256": "e38cde1850981c651bec613bfdb0758bc1c95f9872fddb3cd95072820cee92c1",
+      "size": 1312,
+      "url": "https://github.com/JinHo-von-Choi/exdexex-catalog/releases/download/packages/exdexex.failed-commands-1.0.0.exdexext"
+    },
+    {
+      "id": "exdexex.server-basics",
+      "version": "1.0.0",
+      "name": "Server basics",
+      "publisher": "exDEXex",
+      "description": "Commands for a first look at a Linux server, and a runbook that restarts a service.",
+      "license": "CC0-1.0",
+      "minApp": "0.10.0",
+      "contents": [
+        "snippets",
+        "runbooks"
+      ],
+      "permissions": [],
+      "sha256": "ebd55505340dd17622312bcb675790e9287f6521afb42f8221b320b6e6235c98",
+      "size": 1124,
+      "url": "https://github.com/JinHo-von-Choi/exdexex-catalog/releases/download/packages/exdexex.server-basics-1.0.0.exdexext"
+    },
+    {
+      "id": "exdexex.server-load",
+      "version": "1.0.0",
+      "name": "Server load",
+      "publisher": "exDEXex",
+      "description": "CPU and memory of the computer or server in the focused pane.",
+      "license": "GPL-3.0-only",
+      "minApp": "0.10.0",
+      "contents": [
+        "widgets"
+      ],
+      "permissions": [
+        "hud.cpu",
+        "hud.memory",
+        "session.info"
+      ],
+      "sha256": "7faed9273d1d62657001e26da618a023cb33d819f40d06ced98f78fe42d17ab4",
+      "size": 1766,
+      "url": "https://github.com/JinHo-von-Choi/exdexex-catalog/releases/download/packages/exdexex.server-load-1.0.0.exdexext"
+    }
+  ],
+  "revoked": []
+}
